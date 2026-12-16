@@ -1,6 +1,6 @@
 # honesty-mcp
 
-**[Try the kits in your browser →](https://lkopietz3-byte.github.io/honesty-kits/)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
+**[Try the kits in your browser →](https://honestykits.com/)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
 
 An MCP server that lets a coding agent such as Claude Code or Claude Desktop run
 the honesty kits as tools. The tools validate inputs with Zod and use the kits'
